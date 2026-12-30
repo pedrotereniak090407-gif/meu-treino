@@ -22,4 +22,4 @@ Alterações: relevo, fibras e cores pintados aqui; abdômen redesenhado em gomo
 
 ## Mapa do cardio
 
-Ruas e caminhos © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
+Ruas, caminhos e a lista de lugares de Guarulhos (`guarulhos.json`, um recorte dos dados, na mesma licença) © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
